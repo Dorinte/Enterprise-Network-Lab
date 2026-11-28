@@ -2,4 +2,16 @@
 Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, inter-VLAN routing, DHCP, OSPF dynamic routing, and modeling for an HQ, branch office, and DMZ/screened subnet
 
 ## Phase 1: VLANs and inter-VLAN routing
+
+**Goals:** Segment the main network into staff, servers, guest, and management VLANS and utilize router-on-a-stick for communication between them.
+
+**Achieved**
+- Created VLANS 10-staff, 20-servers, 30-guests, and 99-management on SW1.
+- Configured interface f0/1 as an 802.1Q trunk to router 1 (R1) with native VLAN 99; only allowing VLANs 10, 20, 30, and 99.
+- Assigned access ports to each VLAN for each endpoint in servers, staff, and guest.
+- Configured four subinterfaces on R1's g0/0/0, one for each VLAN acting as each VLANs default gateway.
+
 ![Phase 1 Topology](Diagrams/TopologyProof.png)
+*Main Topology: SW1 trunks to R1, which routes in-between all VLANs.*
+
+**Switch configuration**
