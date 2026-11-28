@@ -96,10 +96,36 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 *Intefaces properly assigned and added branch switch + PC on left and DMZ switch and PC on right.*
 
-**Link Addressing:**
+**Link addressing table:**
 
 | Link | Subnet | R1 | R2 | R3 |
 |---|---|---|---|---|
 | R1-R2 | 10.0.12.0/30 | g0/0/1, 10.0.12.1 | g0/0/0, 10.0.12.2 | |
-| R1-R3 | 10.0.13.0/30 | Vlan13 (via g0/1/0), 10.0.13.1 | | g0/0/1, 10.0.13.2 |
-| R2-R3 | 10.0.23.0/30 | | g0/0/1, 10.0.23.1 | 0/0/0, 10.0.23.2 |
+| R1-R3 | 10.0.13.0/30 | Vlan13 (via g0/1/0), 10.0.13.1 | | g0/0/0, 10.0.13.2 |
+| R2-R3 | 10.0.23.0/30 | | g0/0/1, 10.0.23.1 | 0/0/1, 10.0.23.2 |
+
+**Router configuration:**
+
+![R1 SVI config](CiscoProjectScreenshots/Phase3-router-links/RunningConfigVlan13PT1.png)
+![VLAN switch brief](CiscoProjectScreenshots/Phase3-router-links/RunningConfigVlan13PT2.png)
+
+*g0/1/0 as access port in VLAN 13, interface Vlan13 has routed IP for the R1-R3 link (Same for the other SVIs just with different VLANs)*
+
+![R1 interface status](CiscoProjectScreenshots/Phase3-router-links/IPInterfaceBriefR1.png)
+![R2 interface status](CiscoProjectScreenshots/Phase3-router-links/IPInterfaceBriefR2.png)
+![R3 interface status](CiscoProjectScreenshots/Phase3-router-links/IPInterfaceBriefR3.png)
+
+*"show ip interface brief" on R1, R2, and R3; all up/up*
+
+**Testing:**
+
+![Triangle ping 1(CiscoProjectScreenshots/Phase3-router-links/PingR1toR2Proof.png)]
+![Triangle ping 2(CiscoProjectScreenshots/Phase3-router-links/PingR1toR3Proof.png)]
+![Triangle ping 3(CiscoProjectScreenshots/Phase3-router-links/PingR2toR3Proof.png)]
+
+*Successful pings across R1-R2, R1-R3, and R2-R3. All links work.*
+
+**Troubleshooting log:**
+
+-**Could not assign IP address to router's module ports** the added modules have switch interfaces so I needed to created routed SVIs on each router with their own VLAN.
+-**R1-R3 ping failed while R1-R2 worked** R3's g0/0/0 was cable to R2 instead of R1. Switched cables around to fix.
