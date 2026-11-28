@@ -59,14 +59,15 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 **Testing:**
 
-[DHCP bindings](CiscoProjectScreenshots/Phase2-dhcp/DHCPLeaseBindingProof.png)
+![DHCP bindings](CiscoProjectScreenshots/Phase2-dhcp/DHCPLeaseBindingProof.png)
 
 *"show ip dhcp binding" on R1 displaying leases for staff and guest PCs with correct VLANs.*
 
-[DHCP bindings](CiscoProjectScreenshots/Phase2-dhcp/PC1DHCPProof.png)
-[DHCP bindings](CiscoProjectScreenshots/Phase2-dhcp/PC3DHCPProof.png)
+![DHCP bindings](CiscoProjectScreenshots/Phase2-dhcp/PC1DHCPProof.png)
+![DHCP bindings](CiscoProjectScreenshots/Phase2-dhcp/PC3DHCPProof.png)
 
 *"ipconfig /all" on staff and guest PCs proving DHCP assignments.*
 
 ![PC1 to PC3 ping](CiscoProjectScreenshots/Phase2-dhcp/PreACLPC1toPC3.png)
+
 *Staff PC pinging guest PC through DHCP assigned address.*
