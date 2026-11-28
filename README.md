@@ -24,3 +24,7 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 ![SW1 Trunk](CiscoProjectScreenshots/Phase1-vlans-routing/TrunkProof.png)
 
 *"show interface trunk" on SW1 displaying trunking on Fa0/1 with native VLAN 99 and VLANS 10, 20, 30, and 99 allowed*
+
+**Router configuration:**
+
+![R1 subinterfaces](CiscoProjectScreenshots/Phase1-vlans-routing/SubinterfacingProof.png)
