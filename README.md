@@ -23,7 +23,7 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 ![SW1 Trunk](CiscoProjectScreenshots/Phase1-vlans-routing/TrunkProof.png)
 
-*"show interface trunk" on SW1 displaying trunking on Fa0/1 with native VLAN 99 and VLANS 10, 20, 30, and 99 allowed*
+*"show interface trunk" on SW1 displaying trunking on Fa0/1 with native VLAN 99 and VLANS 10, 20, 30, and 99 allowed.*
 
 **Router configuration:**
 
@@ -36,5 +36,7 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 ![PC1 to PC2 ping](CiscoProjectScreenshots/Phase2-dhcp/PreACLPC1toPC2.png)
 ![PC1 to PC2 ping](CiscoProjectScreenshots/Phase2-dhcp/PreACLPC1toPC3.png)
 
-*Staff PC can ping server and guest PCs successfully across VLANS*
+*Staff PC can ping server and guest PCs successfully across VLANS.*
 
+**Troubleshooting log:**
+-**Hosts could not reach respective gateways:** all PCs on VLAN 1. Found via "show vlan brief", fixed via "switchport access vlan"
