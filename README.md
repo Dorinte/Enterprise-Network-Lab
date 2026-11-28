@@ -145,7 +145,7 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 **Before OSPF:**
 
-![R1 route table before OSPF](CiscoProjectScreenshots/IPRoutePreOSPF.png)
-![R1 route table before OSPF](CiscoProjectScreenshots/PC1toBranchPCPingFailBeforeOSPF.png)
+![R1 route table before OSPF](CiscoProjectScreenshots/Phase4-ospf/IPRoutePreOSPF.png)
+![R1 route table before OSPF](CiscoProjectScreenshots/Phase4-ospf/PC1toBranchPCPingFailBeforeOSPF.png)
 
 
