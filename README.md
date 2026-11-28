@@ -111,7 +111,7 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 *g0/1/0 as access port in VLAN 13, interface Vlan13 has routed IP for the R1-R3 link (Same for the other SVIs just with different VLANs)*
 
-![R1 interface status](CiscoProjectScreenshots/Phase3-router-links/IPInterfaceBriefR1.png)
+![R1 interface status](CiscoProjectScreenshots/Phase3-router-links/IPinterfaceBriefR1.png)
 ![R2 interface status](CiscoProjectScreenshots/Phase3-router-links/IPInterfaceBriefR2.png)
 ![R3 interface status](CiscoProjectScreenshots/Phase3-router-links/IPInterfaceBriefR3.png)
 
