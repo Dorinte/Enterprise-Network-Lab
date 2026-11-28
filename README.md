@@ -40,7 +40,7 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 **Troubleshooting log:**
 
--**Hosts could not reach respective gateways:** all PCs on VLAN 1. Found via "show vlan brief", fixed via "switchport access vlan"
+- **Hosts could not reach respective gateways:** all PCs on VLAN 1. Found via "show vlan brief", fixed via "switchport access vlan"
 
 ## Phase 2: DHCP
 
@@ -78,7 +78,7 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 **Achieved:**
 - Assigned addresses to each /30 link between routers: R1-R2 - 10.0.12.0/30. R1-R3 - 10.0.13.0/30, and R2-R3 - 10.0.23.0/30.
-- Module interfaces mistakenly chosen as layer 2, so I configured some connections as an SVI.
+- Module interfaces were layer 2, so I configured some connections as an SVI.
   - R1: g0/1/0 in VLAN 13 which is associated with R1-R3 link.
   - R2: g0/1/0 in VLAN 50 which is for the branch LAN gateway.
   - R3: g0/1/0 in VLAN 40 for the screened subnet gateway.
@@ -88,13 +88,13 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 | Router | Interface | VLAN |  SVI address  |
 |--------|-----------|------|---------------|
-|   R1   |   g0/1/0  |  13  |  10.0.13.1/13 |
+|   R1   |   g0/1/0  |  13  |  10.0.13.1/30 |
 |   R2   |   g0/1/0  |  50  |192.168.50.1/24|
 |   R3   |   g0/1/0  |  40  | 172.16.0.1/24 |
 
 ![Phase 3 topology](Diagrams/TopologyProof2.png)
 
-*Intefaces properly assigned and added branch switch + PC on left and DMZ switch and PC on right.*
+*Interfaces properly assigned and added branch switch + PC on left and DMZ switch and PC on right.*
 
 **Link addressing table:**
 
@@ -102,7 +102,7 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 |---|---|---|---|---|
 | R1-R2 | 10.0.12.0/30 | g0/0/1, 10.0.12.1 | g0/0/0, 10.0.12.2 | |
 | R1-R3 | 10.0.13.0/30 | Vlan13 (via g0/1/0), 10.0.13.1 | | g0/0/0, 10.0.13.2 |
-| R2-R3 | 10.0.23.0/30 | | g0/0/1, 10.0.23.1 | 0/0/1, 10.0.23.2 |
+| R2-R3 | 10.0.23.0/30 | | g0/0/1, 10.0.23.1 | g0/0/1, 10.0.23.2 |
 
 **Router configuration:**
 
@@ -119,14 +119,14 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 **Testing:**
 
-![Triangle ping 1](CiscoProjectScreenshots/Phase3-router-links/PingR1toR2Proof.png)]
-![Triangle ping 2](CiscoProjectScreenshots/Phase3-router-links/PingR1toR3Proof.png)]
-![Triangle ping 3](CiscoProjectScreenshots/Phase3-router-links/PingR2toR3Proof.png)]
+![Triangle ping 1](CiscoProjectScreenshots/Phase3-router-links/PingR1toR2Proof.png)
+![Triangle ping 2](CiscoProjectScreenshots/Phase3-router-links/PingR1toR3Proof.png)
+![Triangle ping 3](CiscoProjectScreenshots/Phase3-router-links/PingR2toR3Proof.png)
 
 *Successful pings across R1-R2, R1-R3, and R2-R3. All links work.*
 
 **Troubleshooting log:**
 
--**Could not assign IP address to router's module ports** the added modules have switch interfaces so I needed to created routed SVIs on each router with their own VLAN.
+- **Could not assign IP address to router's module ports** the added modules have switch interfaces so I needed to create routed SVIs on each router with their own VLAN.
 
--**R1-R3 ping failed while R1-R2 worked** R3's g0/0/0 was cable to R2 instead of R1. Switched cables around to fix.
+- **R1-R3 ping failed while R1-R2 worked** R3's g0/0/0 was cable to R2 instead of R1. Switched cables around to fix.
