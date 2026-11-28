@@ -53,4 +53,6 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 **Router configuration:**
 
+*"show ip dhcp pool" on R1 showing VLAN 10 and 30 pools with gateway, network, and leased counts.*
+
 ![R1 DHCP pools](CiscoProjectScreenshots/Phase2-dhcp/01-r1-dhcp-pools.png)
