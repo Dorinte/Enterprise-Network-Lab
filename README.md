@@ -16,6 +16,7 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 *Main Topology: SW1 trunks to R1, which routes in-between all VLANs.*
 
 **Switch configuration**
+
 ![SW1 VLANS](CiscoProjectScreenshots/Phase1-vlans-routing/VLANProofImage.png)
 
 *"show vlan brief" on SW1 showing VLANs and access ports.*
