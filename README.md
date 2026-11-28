@@ -42,7 +42,7 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 -**Hosts could not reach respective gateways:** all PCs on VLAN 1. Found via "show vlan brief", fixed via "switchport access vlan"
 
-##Phase 2: DHCP##
+##Phase 2: DHCP
 
 **Goals:** Disable static addressing on staff and guest VLANs; replace with DHCP addressing via R1.
 
