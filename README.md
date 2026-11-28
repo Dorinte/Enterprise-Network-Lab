@@ -39,4 +39,5 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 *Staff PC can ping server and guest PCs successfully across VLANS.*
 
 **Troubleshooting log:**
+
 -**Hosts could not reach respective gateways:** all PCs on VLAN 1. Found via "show vlan brief", fixed via "switchport access vlan"
