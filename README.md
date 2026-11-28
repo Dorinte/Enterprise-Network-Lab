@@ -34,3 +34,7 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 **Testing:**
 
 ![PC1 to PC2 ping](CiscoProjectScreenshots/Phase2-dhcp/PreACLPC1toPC2.png)
+![PC1 to PC2 ping](CiscoProjectScreenshots/Phase2-dhcp/PreACLPC1toPC3.png)
+
+*Staff PC can ping server and guest PCs successfully across VLANS*
+
