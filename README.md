@@ -71,3 +71,17 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 ![PC1 to PC3 ping](CiscoProjectScreenshots/Phase2-dhcp/PreACLPC1toPC3.png)
 
 *Staff PC pinging guest PC through DHCP assigned address.*
+
+## Phase 3: Linking Routers
+
+**Goals:** Connect routers 1, 2 and 3 giving OSPF a redundant path when set up and providing addresses to each router-router connection.
+
+**Achieved:**
+- Assigned addresses to each /30 link between routers: R1-R2 - 10.0.12.0/30. R1-R3 - 10.0.13.0/30, and R2-R3 - 10.0.23.0/30.
+- Module interfaces mistakenly chosen as layer 2, so I configured the R1-R3 connection as an SVI. g0/1/0 is an access port in VLAN 13 which is associated with 10.0.13.0/30.
+- All three routers can successfully communicate between one another via their assigned link addresses.
+
+![Phase 3 topology](Diagrams/TopologyProof2.png)
+
+*Intefaces properly assigned and added branch switch + PC on left and DMZ switch and PC on right.*
+
