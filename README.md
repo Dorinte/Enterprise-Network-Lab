@@ -119,9 +119,9 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 **Testing:**
 
-![Triangle ping 1(CiscoProjectScreenshots/Phase3-router-links/PingR1toR2Proof.png)]
-![Triangle ping 2(CiscoProjectScreenshots/Phase3-router-links/PingR1toR3Proof.png)]
-![Triangle ping 3(CiscoProjectScreenshots/Phase3-router-links/PingR2toR3Proof.png)]
+![Triangle ping 1](CiscoProjectScreenshots/Phase3-router-links/PingR1toR2Proof.png)]
+![Triangle ping 2](CiscoProjectScreenshots/Phase3-router-links/PingR1toR3Proof.png)]
+![Triangle ping 3](CiscoProjectScreenshots/Phase3-router-links/PingR2toR3Proof.png)]
 
 *Successful pings across R1-R2, R1-R3, and R2-R3. All links work.*
 
