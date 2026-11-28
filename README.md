@@ -128,4 +128,5 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 **Troubleshooting log:**
 
 -**Could not assign IP address to router's module ports** the added modules have switch interfaces so I needed to created routed SVIs on each router with their own VLAN.
+
 -**R1-R3 ping failed while R1-R2 worked** R3's g0/0/0 was cable to R2 instead of R1. Switched cables around to fix.
