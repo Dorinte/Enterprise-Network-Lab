@@ -30,3 +30,7 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 ![R1 subinterfaces](CiscoProjectScreenshots/Phase1-vlans-routing/SubinterfacingProof.png)
 
 *"show ip interface brief" on R1 showing all subinterfaces up/up with default gateways.*
+
+**Testing:**
+
+![PC1 to PC2 ping](CiscoProjectScreenshots/Phase2-dhcp/PreACLPC1toPC2.png)
