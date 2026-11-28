@@ -12,11 +12,14 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 - Configured four subinterfaces on R1's g0/0/0, one for each VLAN acting as each VLANs default gateway.
 
 ![Phase 1 Topology](Diagrams/TopologyProof.png)
+
 *Main Topology: SW1 trunks to R1, which routes in-between all VLANs.*
 
 **Switch configuration**
 ![SW1 VLANS](CiscoProjectScreenshots/Phase1-vlans-routing/VLANProofImage.png)
+
 *"show vlan brief" on SW1 showing VLANs and access ports.*
 
 ![SW1 Trunk](CiscoProjectScreenshots/Phase1-vlans-routing/TrunkProof)
+
 *"show interface trunk" on SW1 displaying trunking on Fa0/1 with native VLAN 99 and VLANS 10, 20, 30, and 99 allowed*
