@@ -3,10 +3,10 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 ## Phase 1: VLANs and inter-VLAN routing
 
-**Goals:** Segment the main network into staff, servers, guest, and management VLANS and utilize router-on-a-stick for communication between them.
+**Goals:** Segment the main network into staff, servers, guest, and management VLANs and utilize router-on-a-stick for communication between them.
 
 **Achieved:**
-- Created VLANS 10-staff, 20-servers, 30-guests, and 99-management on SW1.
+- Created VLANs 10-staff, 20-servers, 30-guests, and 99-management on SW1.
 - Configured interface f0/1 as an 802.1Q trunk to router 1 (R1) with native VLAN 99; only allowing VLANs 10, 20, 30, and 99.
 - Assigned access ports to each VLAN for each endpoint in servers, staff, and guest.
 - Configured four subinterfaces on R1's g0/0/0, one for each VLAN acting as each VLANs default gateway.
@@ -23,7 +23,7 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 ![SW1 Trunk](CiscoProjectScreenshots/Phase1-vlans-routing/TrunkProof.png)
 
-*"show interface trunk" on SW1 displaying trunking on Fa0/1 with native VLAN 99 and VLANS 10, 20, 30, and 99 allowed.*
+*"show interface trunk" on SW1 displaying trunking on Fa0/1 with native VLAN 99 and VLANs 10, 20, 30, and 99 allowed.*
 
 **Router configuration:**
 
@@ -36,7 +36,7 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 ![PC1 to PC2 ping](CiscoProjectScreenshots/Phase2-dhcp/PreACLPC1toPC2.png)
 ![PC1 to PC3 ping](CiscoProjectScreenshots/Phase2-dhcp/PreACLPC1toPC3.png)
 
-*Staff PC can ping server and guest PCs successfully across VLANS.*
+*Staff PC can ping server and guest PCs successfully across VLANs.*
 
 **Troubleshooting log:**
 
