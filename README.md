@@ -28,3 +28,5 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 **Router configuration:**
 
 ![R1 subinterfaces](CiscoProjectScreenshots/Phase1-vlans-routing/SubinterfacingProof.png)
+
+*"show ip interface brief" on R1 showing all subinterfaces up/up with default gateways.*
