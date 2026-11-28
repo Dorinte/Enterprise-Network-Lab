@@ -41,3 +41,16 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 **Troubleshooting log:**
 
 -**Hosts could not reach respective gateways:** all PCs on VLAN 1. Found via "show vlan brief", fixed via "switchport access vlan"
+
+##Phase 2: DHCP##
+
+**Goals:** Disable static addressing on staff and guest VLANs; replace with DHCP addressing via R1.
+
+**Achieved:**
+- Configured DHCP pools on R1 for both VLANs handing out respective gateways and DNS server.
+- Excluded .1 - .9 address ranges to avoid IP conflicts with gateway and spare static addresses.
+- Staff and guest VLAN endpoints properly receive DHCP assignments.
+
+**Router configuration:**
+
+![R1 DHCP pools](CiscoProjectScreenshots/Phase2-dhcp/01-r1-dhcp-pools.png)
