@@ -98,3 +98,8 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 **Link Addressing:**
 
+| Link | Subnet | R1 | R2 | R3 |
+|---|---|---|---|---|
+| R1-R2 | 10.0.12.0/30 | `g0/0/1`, 10.0.12.1 | `g0/0/0`, 10.0.12.2 | |
+| R1-R3 | 10.0.13.0/30 | `Vlan13` (port `g0/1/0`), 10.0.13.1 | | `g0/0/1`, 10.0.13.2 |
+| R2-R3 | 10.0.23.0/30 | | `g0/0/1`, 10.0.23.1 | `g0/0/0`, 10.0.23.2 |
