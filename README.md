@@ -130,3 +130,22 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 - **Could not assign IP address to router's module ports** the added modules have switch interfaces so I needed to create routed SVIs on each router with their own VLAN.
 
 - **R1-R3 ping failed while R1-R2 worked** R3's g0/0/0 was cable to R2 instead of R1. Switched cables around to fix.
+
+## Phase 4: OSPF Dynamic Routing
+
+**Goals:** Configure dynamic routing between all sites via OSPF and prove redundancy in the case a router link fails.
+
+**Achieved:**
+
+- Configured OSPF on R1, R2, and R3 with router IDs 1.1.1.1, 2.2.2.2, and 3.3.3.3 respectively.
+- Advertised all connected networks.
+- Set all LAN-side interfaces to passive so OSPF hello packets only go to router-router connections.
+- Verified reachability across every network.
+- Shut down R1-R3 link to confirm traffic reroute and redundancy.
+
+**Before OSPF:**
+
+![R1 route table before OSPF](CiscoProjectScreenshots/IPRoutePreOSPF.png)
+![R1 route table before OSPF](CiscoProjectScreenshots/PC1toBranchPCPingFailBeforeOSPF.png)
+
+
