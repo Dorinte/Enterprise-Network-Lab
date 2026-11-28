@@ -78,10 +78,14 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 **Achieved:**
 - Assigned addresses to each /30 link between routers: R1-R2 - 10.0.12.0/30. R1-R3 - 10.0.13.0/30, and R2-R3 - 10.0.23.0/30.
-- Module interfaces mistakenly chosen as layer 2, so I configured the R1-R3 connection as an SVI. g0/1/0 is an access port in VLAN 13 which is associated with 10.0.13.0/30.
+- Module interfaces mistakenly chosen as layer 2, so I configured some connections as an SVI.
+  - R1: g0/1/0 in VLAN 13 which is associated with R1-R3 link.
+  - R2: 
 - All three routers can successfully communicate between one another via their assigned link addresses.
 
 ![Phase 3 topology](Diagrams/TopologyProof2.png)
 
 *Intefaces properly assigned and added branch switch + PC on left and DMZ switch and PC on right.*
+
+**Link Addressing:**
 
