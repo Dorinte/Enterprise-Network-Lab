@@ -175,6 +175,21 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 *After shutting down R1's g0/1/0, the neighbor table drops R3 and flows traffic through R2 instead indicated by longer tracert path. Restoring the router link brought back full functionality.*
 
-**Troubleshooting log:**
+**Troubleshooting log:*
 
 -**Native VLAN mismatch on branch and DMZ switches:** Both DMZ and branch switches were throwing a mismatched native VLAN port error while configuring. Assigned branch and DMZ switch ports to VLAN 50 and 40 respectively, removing the errors.
+
+## Phase 5: Isolating Guest network with ACLs
+
+**Goals:** Isolate the Guest VLAN from internal resources while allowing access to the DMZ web server and DHCP leases.
+
+**Achieved:**
+
+- Created extended ACL named "GUEST-IN" and applied it to R1's Guest subinterface g0/0/0.30.
+- Permitted DHCP and HTTP traffic only to the DMZ web server.
+- Denied Guest access to Staff, Management, Server, and Branch as well as anything else that may be inside the DMZ.
+- Verified via tests and resulting ACL hit counts.
+
+**Router configuration:**
+
+[GUEST_IN ACL](CiscoProjectScreenshots/Phase5-acls/ACLConfiguration.png)
