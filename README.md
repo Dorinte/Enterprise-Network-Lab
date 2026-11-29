@@ -196,7 +196,7 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 **Router configuration:**
 
-![GUEST_IN ACL](CiscoProjectScreenshots/Phase5-ACL/ACLConfiguration.png)
+![GUEST-IN ACL](CiscoProjectScreenshots/Phase5-ACL/ACLConfiguration.png)
 
 *Extended ACL "GUEST-IN" applied on g0/0/0.30.*
 
@@ -221,4 +221,4 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 *"show access-list" showing match counts on the permit/deny rules post testing.*
 
-**Note:** Standard ACLs like this are stateless so pinging from a Staff PC to a Guest one will also fail due to the ACL. This limitation can be remediated if a stateful firewall was in place such as pfSense.
+**Note:** Extended ACLs like this are stateless so pinging from a Staff PC to a Guest one will also fail due to the ACL. This limitation can be remediated if a stateful firewall was in place such as pfSense.
