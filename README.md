@@ -171,7 +171,7 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 **Redundancy Test:**
 
 ![R1-R3 link shutdown](CiscoProjectScreenshots/Phase4-ospf/ShutdownRedundancyProof.png)
-![Tracert after shutdown](CiscoProjectScreenshots/Phase4-ospf/TracertRedundancyProofr.png)
+![Tracert after shutdown](CiscoProjectScreenshots/Phase4-ospf/TracertRedundancyProof.png)
 
 *After shutting down R1's g0/1/0, the neighbor table drops R3 and flows traffic through R2 instead indicated by longer tracert path. Restoring the router link brought back full functionality.*
 
