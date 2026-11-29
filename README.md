@@ -190,6 +190,16 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 - Denied Guest access to Staff, Management, Server, and Branch as well as anything else that may be inside the DMZ.
 - Verified via tests and resulting ACL hit counts.
 
+![Phase 5 topology](Diagrams/TopologyProof3.png)
+
+*Added distinctions to DMZ zone and context to Guest network.*
+
 **Router configuration:**
 
 ![GUEST_IN ACL](CiscoProjectScreenshots/Phase5-ACL/ACLConfiguration.png)
+
+*Extended ACL "GUEST-IN" applied on g0/0/0.30.*
+
+**Testing:**
+
+
