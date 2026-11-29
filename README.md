@@ -202,4 +202,6 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 **Testing:**
 
-
+![Guest blocked1](CiscoProjectScreenshots/Phase5-acls/GuestPingToBranchFail.png)
+![Guest blocked2](CiscoProjectScreenshots/Phase5-acls/GuestPingToServersFail.png)
+![Guest blocked3](CiscoProjectScreenshots/Phase5-acls/GuestPingToStaffFail.png)
