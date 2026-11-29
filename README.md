@@ -148,13 +148,33 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 ![R1 route table before OSPF](CiscoProjectScreenshots/Phase4-ospf/IPRoutePreOSPF.png)
 ![R1 route table before OSPF](CiscoProjectScreenshots/Phase4-ospf/PC1toBranchPCPingFailBeforeOSPF.png)
 
-**"show ip route"** on R1 only showing local routes and PC1 ping to branch PC unable to connect.
+*"show ip route" on R1 only showing local routes and PC1 ping to branch PC unable to connect.*
 
 **Router configuration:**
 
 ![OSPF neighbors](CiscoProjectScreenshots/Phase4-ospf/NeighborRedundancyProof.png)
 
-**"show ip ospf neighbor"** showing two neighbors in full state.
+*"show ip ospf neighbor" showing two neighbors in full state.*
 
+![R1 OSPF routes](CiscoProjectScreenshots/Phase4-ospf/R1OSPFRoutes.png)
 
+*"show ip route ospf" on R1 showing the branch (192.168.50.0/24) and DMZ (172.16.0.0/24) learned via OSPF.*
 
+**Testing:**
+
+![Pings after OSPF](CiscoProjectScreenshots/Phase4-ospf/PC1toBranchPCPingSuccesssAfterOSPF.png)
+![Pings after OSPF2](CiscoProjectScreenshots/Phase4-ospf/PC1toDMZPCPingSuccessAfterOSPF.png)
+![Tracert to DMZ](CiscoProjectScreenshots/Phase4-ospf/PC1TracertToDMZAfterOSPF.png)
+
+*PC1 successfully pinging both DMZ PC and branch PC as well as tracert to DMZ PC showing route through R3.*
+
+**Redundancy Test:**
+
+![R1-R3 link shutdown](CiscoProjectScreenshots/Phase4-ospf/ShutdownRedundancyProof.png)
+![Tracert after shutdown](CiscoProjectScreenshots/Phase4-ospf/TracertRedundancyProofr.png)
+
+*After shutting down R1's g0/1/0, the neighbor table drops R3 and flows traffic through R2 instead indicated by longer tracert path. Restoring the router link brought back full functionality.*
+
+**Troubleshooting log:**
+
+-**Native VLAN mismatch on branch and DMZ switches:** Both DMZ and branch switches were throwing a mismatched native VLAN port error while configuring. Assigned branch and DMZ switch ports to VLAN 50 and 40 respectively, removing the errors.
