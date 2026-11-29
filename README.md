@@ -152,6 +152,9 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 **Router configuration:**
 
+![OSPF neighbors](CiscoProjectScreenshots/Phase4-ospf/NeighborRedundancyProof.png)
+
+**"show ip ospf neighbor"** showing two neighbors in full state.
 
 
 
