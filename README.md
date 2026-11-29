@@ -148,4 +148,10 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 ![R1 route table before OSPF](CiscoProjectScreenshots/Phase4-ospf/IPRoutePreOSPF.png)
 ![R1 route table before OSPF](CiscoProjectScreenshots/Phase4-ospf/PC1toBranchPCPingFailBeforeOSPF.png)
 
+**"show ip route"** on R1 only showing local routes and PC1 ping to branch PC unable to connect.
+
+**Router configuration:**
+
+
+
 
