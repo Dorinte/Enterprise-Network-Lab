@@ -202,6 +202,23 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 **Testing:**
 
-![Guest blocked1](CiscoProjectScreenshots/Phase5-acls/GuestPingToBranchFail.png)
-![Guest blocked2](CiscoProjectScreenshots/Phase5-acls/GuestPingToServersFail.png)
-![Guest blocked3](CiscoProjectScreenshots/Phase5-acls/GuestPingToStaffFail.png)
+![Guest blocked1](CiscoProjectScreenshots/Phase5-ACL/GuestPingToBranchFail.png)
+![Guest blocked2](CiscoProjectScreenshots/Phase5-ACL/GuestPingToServersFail.png)
+![Guest blocked3](CiscoProjectScreenshots/Phase5-ACL/GuestPingToStaffFail.png)
+
+*Guest PC fails to ping Branch, Servers, or Staff PCs.*
+
+![Guest to DMZ1](CiscoProjectScreenshots/Phase5-ACL/GuestPingToWebServerSuccess.png)
+![Guest to DMZ2](CiscoProjectScreenshots/Phase5-ACL/GuestAccessingWebServerSuccess.png)
+
+*Guest PC successfully able to ping and access the Web Server via web browser.*
+
+![Guest DHCP lease](CiscoProjectScreenshots/Phase5-ACL/DHCPRenewalTest.png)
+
+*After renewing DHCP lease, Guest PC is still receiving IP assignments from DHCP server post ACL.*
+
+![ACL hit counts](CiscoProjectScreenshots/Phase5-ACL/R1ShowAccess-ListPostTest.png)
+
+*"show access-list" showing match counts on the permit/deny rules post testing.*
+
+**Note:** Standard ACLs like this are stateless so pinging from a Staff PC to a Guest one will also fail due to the ACL. This limitation can be remediated if a stateful firewall was in place such as pfSense.
