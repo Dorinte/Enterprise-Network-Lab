@@ -156,7 +156,7 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 *"show ip ospf neighbor" showing two neighbors in full state.*
 
-![R1 OSPF routes](CiscoProjectScreenshots/Phase4-ospf/R1OSPFRoutes.png)
+![R1 OSPF routes](CiscoProjectScreenshots/Phase5-ACL/ACLConfiguration.png)
 
 *"show ip route ospf" on R1 showing the branch (192.168.50.0/24) and DMZ (172.16.0.0/24) learned via OSPF.*
 
