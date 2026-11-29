@@ -192,4 +192,4 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 **Router configuration:**
 
-[GUEST_IN ACL](CiscoProjectScreenshots/Phase5-ACL/ACLConfiguration.png.png)
+[GUEST_IN ACL](CiscoProjectScreenshots/Phase5-ACL/ACLConfiguration.png)
