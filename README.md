@@ -236,4 +236,23 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 - Shutdown unused ports and placed them within a storage VLAN (999).
 - Disabled DNS lookups via "no ip domain-lookup"
 
+![Final topology](Diagrams/TopologyProofFinal)
+
+*Final topology after wrapping up hardening.*
+
+### Encrypted management
+
+![SSH R1](CiscoProjectScreenshots/Phase6-hardening/R1showipssh)
+
+<details>
+  <summary>SSH enabled on all devices (R2, R3, SW1, BranchSW, and DMZSW)</summary>
+
+  ![SSH R21](CiscoProjectScreenshots/Phase6-hardening/R1showipssh)
+  ![SSH R31](CiscoProjectScreenshots/Phase6-hardening/R1showipssh)
+  ![SSH SW1](CiscoProjectScreenshots/Phase6-hardening/R1showipssh)
+  ![SSH BranchSW](CiscoProjectScreenshots/Phase6-hardening/R1showipssh)
+  ![SSH DZMSW](CiscoProjectScreenshots/Phase6-hardening/R1showipssh)
+  
+</details>
+
 ****
