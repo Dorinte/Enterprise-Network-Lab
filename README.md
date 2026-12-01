@@ -266,7 +266,7 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 ![MGMT_ONLY hit counts](CiscoProjectScreenshots/Phase6-hardening/R1accesslistsandhitcounts.png)
 
-*MGMT_ONLY hit counts: permits from Management PCs, denies from Staff PC.*
+*MGMT_ONLY hit counts: permits from Management PCs but denies from Staff PC.*
 
 <details>
   <summary>VTY configs for all devices</summary>
@@ -274,6 +274,18 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
   ![R1 VTY](CiscoProjectScreenshots/Phase6-hardening/R1vtyconfig.png)
   ![SW1 VTY](CiscoProjectScreenshots/Phase6-hardening/Sw1vtyconfig.png)
   ![BranchSW VTY](CiscoProjectScreenshots/Phase6-hardening/Branchvtyconfig.png)
-  ![DMZhSW VTY](CiscoProjectScreenshots/Phase6-hardening/DMZvtyconfig.png)
+  ![DMZhSW VTY](CiscoProjectScreenshots/Phase6-hardening/Sw1showportsecurity.png)
   
 </details>
+
+### Port security
+
+![Port security summary](CiscoProjectScreenshots/Phase6-hardening/DMZvtyconfig.png)
+
+*SW1 (Staff, Servers, and Management ports) secured with max 1 and violation mode shutdown*
+
+| Before | After |
+|---|---|
+| ![Sticky MAC learned](CiscoProjectScreenshots/Phase6-hardening/Sw1showportsecurityinterface.png) | ![Err-disabled](CiscoProjectScreenshots/Phase6-hardening/portsecurityinterfacestatus.png) |
+| *Staff port with learned sticky MAC* | *Port err-disabled after a different MAC connected* |
+
