@@ -222,3 +222,18 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 *"show access-list" showing match counts on the permit/deny rules post testing.*
 
 **Note:** Extended ACLs like this are stateless so pinging from a Staff PC to a Guest one will also fail due to the ACL. This limitation can be remediated if a stateful firewall was in place such as pfSense.
+
+## Phase 6: Network Hardening
+
+**Goals:** Secure management and access layer with encrypted passwords, restricted access, and port security.
+
+**Achieved:** 
+
+- Set "enable secret" and "service password-encryption" on all routers and switches.
+- Replaced insecure telnet with SSHv2 with 2048-bit RSA keys on all routers and switches.
+- Restricted VTY access to only the Management VLAN (192.168.99.0/24) with an ACL named "MGMT_ONLY".
+- Enabled port security (sticky, shutdown, max 1) on interfaces facing Staff, Servers, Management, Branch, and DMZ. (Guest VLAN is supported by the previously defined GUEST_IN extended ACL)
+- Shutdown unused ports and placed them within a storage VLAN (999).
+- Disabled DNS lookups via "no ip domain-lookup"
+
+****
