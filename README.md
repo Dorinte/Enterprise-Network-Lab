@@ -305,3 +305,11 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 |---|---|
 | ![Ports before](CiscoProjectScreenshots/Phase6-hardening/Sw1showvlanbrief.png) | ![Ports after](CiscoProjectScreenshots/Phase6-hardening/Sw1showvlanbriefafter.png) |
 | *Unused ports active in VLAN 1* | *Unused ports shut down in VLAN 999* |
+
+*Moved all unused ports to a storage VLAN and disabled them via shutdown.*
+
+### Troubleshooting log
+
+-Lots of clerical errors e.g. hostname not being set (needed for RSA key generation), switchports being set to dynamic not access causing issues when setting to no negotiate.
+-Originally wanted to add port security to the guest network the same way as other interfaces however, guest networks have a high turnover rate and unexpected MAC addresses are common as people come and go from the network. Chose to keep the original GUEST_IN ACL.
+-Sticky MAC addresses consistently linking to incorrect devices. Cleared via "clear port-security sticky interface {interface}" and relearned by pinging a host with the correct device.
