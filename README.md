@@ -244,6 +244,8 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 ![SSH R1](CiscoProjectScreenshots/Phase6-hardening/R1showipssh.png)
 
+*SSHv2 enabled on R1 providing an encrypted CLI management platform.*
+
 <details>
   <summary>SSH enabled on all devices (R2, R3, SW1, BranchSW, and DMZSW)</summary>
 
@@ -255,4 +257,13 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
   
 </details>
 
-****
+## Management restrictions
+
+| Allowed (MgmtPC) | Blocked (StaffPC1) |
+|---|---|
+| ![MgmtPC SSH success](CiscoProjectScreenshots/Phase6-hardening/Managementpctossh.png) | ![StaffPC1 SSH failure](CiscoProjectScreenshots/Phase6-hardening/staffpcfailstossh.png) |
+| *SSH from VLAN 99 succeeds* | *SSH from VLAN 10 fails* |
+
+![MGMT_ONLY hit counts](CiscoProjectScreenshots/Phase6-hardening/R1accesslistsandhitcounts.png)
+
+*MGMT_ONLY hit counts: permits from Management PCs, denies from Staff PC.*
