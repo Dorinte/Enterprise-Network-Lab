@@ -311,5 +311,7 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 ### Troubleshooting log
 
 -Lots of clerical errors e.g. hostname not being set (needed for RSA key generation), switchports being set to dynamic not access causing issues when setting to no negotiate.
+
 -Originally wanted to add port security to the guest network the same way as other interfaces however, guest networks have a high turnover rate and unexpected MAC addresses are common as people come and go from the network. Chose to keep the original GUEST_IN ACL.
+
 -Sticky MAC addresses consistently linking to incorrect devices. Cleared via "clear port-security sticky interface {interface}" and relearned by pinging a host with the correct device.
