@@ -289,3 +289,13 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 | ![Sticky MAC learned](CiscoProjectScreenshots/Phase6-hardening/Sw1showportsecurityinterface.png) | ![Err-disabled](CiscoProjectScreenshots/Phase6-hardening/portsecurityinterfacestatus.png) |
 | *Staff port with learned sticky MAC* | *Port err-disabled after a different MAC connected* |
 
+
+<details>
+<summary>Other switches and the Guest port</summary>
+
+![BranchSW port security](CiscoProjectScreenshots/Phase6-hardening/Branchshowportsecurity.png)
+![DMZSW port security](CiscoProjectScreenshots/Phase6-hardening/DMZshowportsecurity.png)
+![Guest port](CiscoProjectScreenshots/Phase6-hardening/guest-port-security.png)
+
+</details>
+
