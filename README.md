@@ -301,3 +301,7 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 ## Unused ports
 
+| Before | After |
+|---|---|
+| ![Ports before](CiscoProjectScreenshots/Phase6-hardening/Sw1showvlanbrief.png) | ![Ports after](CiscoProjectScreenshots/Phase6-hardening/after-ports-status.png) |
+| *Unused ports active in VLAN 1* | *Unused ports shut down in VLAN 999* |
