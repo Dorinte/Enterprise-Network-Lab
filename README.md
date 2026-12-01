@@ -236,22 +236,22 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 - Shutdown unused ports and placed them within a storage VLAN (999).
 - Disabled DNS lookups via "no ip domain-lookup"
 
-![Final topology](Diagrams/TopologyProofFinal)
+![Final topology](Diagrams/TopologyProofFinal.png)
 
 *Final topology after wrapping up hardening.*
 
 ### Encrypted management
 
-![SSH R1](CiscoProjectScreenshots/Phase6-hardening/R1showipssh)
+![SSH R1](CiscoProjectScreenshots/Phase6-hardening/R1showipssh.png)
 
 <details>
   <summary>SSH enabled on all devices (R2, R3, SW1, BranchSW, and DMZSW)</summary>
 
-  ![SSH R21](CiscoProjectScreenshots/Phase6-hardening/R2showipssh)
-  ![SSH R31](CiscoProjectScreenshots/Phase6-hardening/R3showipssh)
-  ![SSH SW1](CiscoProjectScreenshots/Phase6-hardening/Sw1showipssh)
-  ![SSH BranchSW](CiscoProjectScreenshots/Phase6-hardening/Branchshowipssh)
-  ![SSH DZMSW](CiscoProjectScreenshots/Phase6-hardening/DMZshowipssh)
+  ![SSH R21](CiscoProjectScreenshots/Phase6-hardening/R2showipssh.png)
+  ![SSH R31](CiscoProjectScreenshots/Phase6-hardening/R3showipssh.png)
+  ![SSH SW1](CiscoProjectScreenshots/Phase6-hardening/Sw1showipssh.png)
+  ![SSH BranchSW](CiscoProjectScreenshots/Phase6-hardening/Branchshowipssh.png)
+  ![SSH DZMSW](CiscoProjectScreenshots/Phase6-hardening/DMZshowipssh.png)
   
 </details>
 
