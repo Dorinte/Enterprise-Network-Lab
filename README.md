@@ -247,11 +247,11 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 <details>
   <summary>SSH enabled on all devices (R2, R3, SW1, BranchSW, and DMZSW)</summary>
 
-  ![SSH R21](CiscoProjectScreenshots/Phase6-hardening/R1showipssh)
-  ![SSH R31](CiscoProjectScreenshots/Phase6-hardening/R1showipssh)
-  ![SSH SW1](CiscoProjectScreenshots/Phase6-hardening/R1showipssh)
-  ![SSH BranchSW](CiscoProjectScreenshots/Phase6-hardening/R1showipssh)
-  ![SSH DZMSW](CiscoProjectScreenshots/Phase6-hardening/R1showipssh)
+  ![SSH R21](CiscoProjectScreenshots/Phase6-hardening/R2showipssh)
+  ![SSH R31](CiscoProjectScreenshots/Phase6-hardening/R3showipssh)
+  ![SSH SW1](CiscoProjectScreenshots/Phase6-hardening/Sw1showipssh)
+  ![SSH BranchSW](CiscoProjectScreenshots/Phase6-hardening/Branchshowipssh)
+  ![SSH DZMSW](CiscoProjectScreenshots/Phase6-hardening/DMZshowipssh)
   
 </details>
 
