@@ -259,7 +259,7 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 ## Management restrictions
 
-| Allowed (MgmtPC) | Blocked (StaffPC1) |
+| Allowed (MgmtPC) | Blocked (StaffPC) |
 |---|---|
 | ![MgmtPC SSH success](CiscoProjectScreenshots/Phase6-hardening/Managementpctossh.png) | ![StaffPC1 SSH failure](CiscoProjectScreenshots/Phase6-hardening/staffpcfailstossh.png) |
 | *SSH from VLAN 99 succeeds* | *SSH from VLAN 10 fails* |
@@ -267,3 +267,13 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 ![MGMT_ONLY hit counts](CiscoProjectScreenshots/Phase6-hardening/R1accesslistsandhitcounts.png)
 
 *MGMT_ONLY hit counts: permits from Management PCs, denies from Staff PC.*
+
+<details>
+  <summary>VTY configs for all devices</summary>
+
+  ![R1 VTY](CiscoProjectScreenshots/Phase6-hardening/R1vtyconfig.png)
+  ![SW1 VTY](CiscoProjectScreenshots/Phase6-hardening/Sw1vtyconfig.png)
+  ![BranchSW VTY](CiscoProjectScreenshots/Phase6-hardening/Branchvtyconfig.png)
+  ![DMZhSW VTY](CiscoProjectScreenshots/Phase6-hardening/DMZvtyconfig.png)
+  
+</details>
