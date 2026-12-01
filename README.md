@@ -299,3 +299,5 @@ Three router enterprise network in Cisco Packet Tracer with VLAN segmentation, i
 
 </details>
 
+## Unused ports
+
